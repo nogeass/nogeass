@@ -8,6 +8,7 @@
       "exclude": []
     }
   },
+  "_note": "bypass_actors is empty here (base template). nogeass/nogeass repo has OrganizationAdmin bypass applied via API.",
   "bypass_actors": [],
   "rules": [
     {
