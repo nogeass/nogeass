@@ -11,7 +11,8 @@
 
 **Gawain AI（ガウェイン AI）** は、商品画像 1 枚から AI 生成キャラクターが商品をプロモーションする動画を自動生成するサービスです。
 
-- リポジトリ: https://github.com/nogeass/gawain
+[![Gawain AI Demo 1](https://img.youtube.com/vi/Z534T40GwZ8/0.jpg)](https://www.youtube.com/shorts/Z534T40GwZ8)
+[![Gawain AI Demo 2](https://img.youtube.com/vi/iYdspkLgNCU/0.jpg)](https://www.youtube.com/shorts/iYdspkLgNCU)
 
 ## Gawain Plugins
 
