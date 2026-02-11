@@ -28,13 +28,6 @@ Gawain は各 EC プラットフォーム・CMS・SNS 向けのプラグイン�
 | gawain-wordpress-plugin | WordPress | PHP | https://github.com/nogeass/gawain-wordpress-plugin |
 | gawain-tiktok-plugin | TikTok | TypeScript | https://github.com/nogeass/gawain-tiktok-plugin |
 
-## その他のリポジトリ
-
-| リポジトリ | 概要 |
-|---|---|
-| [GPU_SERVER](https://github.com/nogeass/GPU_SERVER) | GPU サーバー構成 |
-| [Lelouch](https://github.com/nogeass/Lelouch) | 内部ツール |
-
 ---
 
 ## コントリビューションガイド
