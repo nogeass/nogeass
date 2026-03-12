@@ -1,121 +1,150 @@
 # nogeass
 
-[nogeass](https://github.com/nogeass) organization のトップレベル README です。
+> **[日本語](readme_ja.md)** | **[한국어](readme_ko.md)** | **[中文](readme_zh.md)**
 
-## nogeass について
+Top-level README for the [nogeass](https://github.com/nogeass) organization.
 
-**ノーギアス株式会社** は AI 技術特化の企業です。
-公式サイト: https://nogeass.com/
+## About no geass inc.
+
+**no geass inc.** (ノーギアス株式会社) is an AI technology company based in Tokyo, Japan.
+
+We don't just chase cutting-edge technology — we turn it into practical, real-world solutions and see it through to full implementation.
+
+- **Practical Innovation** — Transform advanced AI into products that work in the real world
+- **Supporting Challengers** — Back ambitious teams and convert setbacks into learning opportunities
+- **Sustainable Pace** — Design workflows that deliver results through appropriate pacing, not brute force
+- **Continuous Learning** — Never stop growing; maintain gratitude and respect for everyone involved
+
+Official website: [nogeass.com](https://nogeass.com/en)
 
 ## Gawain AI
 
-**Gawain AI（ガウェイン AI）** は、商品画像 1 枚から AI 生成キャラクターが商品をプロモーションする動画を自動生成するサービスです。
+**[Gawain AI](https://gawain.nogeass.com/en)** is a service that automatically generates promotional videos featuring AI-generated characters from just a single product image.
 
-[![Gawain AI Demo 1](https://img.youtube.com/vi/Z534T40GwZ8/0.jpg)](https://www.youtube.com/shorts/Z534T40GwZ8)
-[![Gawain AI Demo 2](https://img.youtube.com/vi/iYdspkLgNCU/0.jpg)](https://www.youtube.com/shorts/iYdspkLgNCU)
+<p>
+  <img src="assets/gif/demo1_en.gif" alt="Gawain AI Demo 1" width="240" />
+  <img src="assets/gif/demo2_en.gif" alt="Gawain AI Demo 2" width="240" />
+</p>
+
+## Gawain MCP Skills
+
+**[Gawain MCP Skills](https://github.com/nogeass/gawain-mcp-skills)** is an MCP (Model Context Protocol) server that integrates Gawain AI's video generation capabilities directly into Claude Code.
+
+Quick install:
+
+```bash
+claude mcp add gawain -- npx @gawain-ai/mcp-server
+```
+
+| Tool | Purpose |
+|------|---------|
+| `generate_video` | Submit video generation jobs |
+| `check_job_status` | Monitor progress and retrieve video URLs |
+
+Supports automatic language detection (ja / en / zh / ko) and cross-language video generation.
 
 ## Gawain Plugins
 
-Gawain は各 EC プラットフォーム・CMS・SNS 向けのプラグインを提供しています。
+Gawain provides plugins for various e-commerce platforms, CMS, and social media.
 
-| プラグイン | 対象プラットフォーム | 言語 | リポジトリ |
-|---|---|---|---|
-| gawain-base-plugin | 共通基盤 | TypeScript | https://github.com/nogeass/gawain-base-plugin |
-| gawain-amazon-plugin | Amazon | TypeScript | https://github.com/nogeass/gawain-amazon-plugin |
-| gawain-rakuten-plugin | 楽天 | TypeScript | https://github.com/nogeass/gawain-rakuten-plugin |
-| gawain-shopify-plugin | Shopify | TypeScript | https://github.com/nogeass/gawain-shopify-plugin |
-| gawain-stores-plugin | STORES | TypeScript | https://github.com/nogeass/gawain-stores-plugin |
-| gawain-ebay-plugin | eBay | TypeScript | https://github.com/nogeass/gawain-ebay-plugin |
-| gawain-wordpress-plugin | WordPress | PHP | https://github.com/nogeass/gawain-wordpress-plugin |
-| gawain-tiktok-plugin | TikTok | TypeScript | https://github.com/nogeass/gawain-tiktok-plugin |
+| Plugin | Platform | Language | Repository |
+|--------|----------|----------|------------|
+| gawain-wordpress-plugin | WordPress | PHP | [nogeass/gawain-wordpress-plugin](https://github.com/nogeass/gawain-wordpress-plugin) |
+| gawain-shopify-plugin | Shopify | TypeScript | [nogeass/gawain-shopify-plugin](https://github.com/nogeass/gawain-shopify-plugin) |
+| gawain-base-plugin | Common base | TypeScript | [nogeass/gawain-base-plugin](https://github.com/nogeass/gawain-base-plugin) |
+| gawain-amazon-plugin | Amazon | TypeScript | [nogeass/gawain-amazon-plugin](https://github.com/nogeass/gawain-amazon-plugin) |
+| gawain-rakuten-plugin | Rakuten | TypeScript | [nogeass/gawain-rakuten-plugin](https://github.com/nogeass/gawain-rakuten-plugin) |
+| gawain-stores-plugin | STORES | TypeScript | [nogeass/gawain-stores-plugin](https://github.com/nogeass/gawain-stores-plugin) |
+| gawain-ebay-plugin | eBay | TypeScript | [nogeass/gawain-ebay-plugin](https://github.com/nogeass/gawain-ebay-plugin) |
+| gawain-tiktok-plugin | TikTok | TypeScript | [nogeass/gawain-tiktok-plugin](https://github.com/nogeass/gawain-tiktok-plugin) |
 
 ---
 
-## コントリビューションガイド
+## Contribution Guide
 
-### Issue
+### Issues
 
-Issue は誰でも起票できます。バグ報告・機能要望・質問など、お気軽にどうぞ。
+Anyone can create issues. Bug reports, feature requests, and questions are all welcome.
 
-### Pull Request の出し方
+### How to Submit a Pull Request
 
-**このorg では「フォーク経由の PR」を必須としています。** upstream リポジトリへの直接ブランチ作成・push はできません。
+**This org requires PRs via fork.** Direct branch creation / push to upstream repos is not allowed.
 
-#### 手順
+#### Steps
 
-1. **Fork** — 対象リポジトリを自分のアカウントにフォーク
-2. **Clone** — フォークしたリポジトリをローカルにクローン
+1. **Fork** — Fork the target repository to your account
+2. **Clone** — Clone your fork locally
    ```bash
    git clone https://github.com/<your-account>/<repo>.git
    cd <repo>
    git remote add upstream https://github.com/nogeass/<repo>.git
    ```
-3. **Branch** — 作業ブランチを切る
+3. **Branch** — Create a working branch
    ```bash
    git checkout -b feature/your-feature
    ```
-4. **Commit** — 変更をコミット（コミットメッセージは英語推奨）
+4. **Commit** — Commit your changes (English commit messages recommended)
    ```bash
    git add <files>
    git commit -m "Add: your feature description"
    ```
-5. **Push** — 自分のフォークに push
+5. **Push** — Push to your fork
    ```bash
    git push origin feature/your-feature
    ```
-6. **Pull Request** — GitHub 上でフォークから upstream へ PR を作成
+6. **Pull Request** — Create a PR from your fork to upstream on GitHub
 
-#### PR のルール
+#### PR Rules
 
-- PR は必ず **フォークから** 作成してください（upstream に直接ブランチは作れません）
-- マージには **Maintainers チームのメンバー 1 名以上の approve** が必要です
-- approve 後に新しいコミットを push した場合、**approve は取り消されます**（再レビューが必要）
-- CI（lint / test / build）が通っていることがマージの前提条件です
-- レビューコメントの未解決スレッドがある場合、マージできません
+- PRs must be created **from a fork** (you cannot create branches on upstream)
+- Merge requires **at least 1 approve from a Maintainers team member**
+- Pushing new commits after approval **resets the approval** (re-review required)
+- CI (lint / test / build) must pass before merge
+- Unresolved review threads block merge
 
-#### コミットメッセージ規約
+#### Commit Message Convention
 
 ```
 <type>: <subject>
 
-<body>(任意)
+<body> (optional)
 ```
 
-type の例: `Add`, `Fix`, `Update`, `Remove`, `Refactor`, `Docs`, `Test`
+Type examples: `Add`, `Fix`, `Update`, `Remove`, `Refactor`, `Docs`, `Test`
 
 ---
 
 ## Branch Protection Policy
 
-各リポジトリの `main`（または `master`）ブランチには以下の保護ルールが適用されています。
+The `main` (or `master`) branch of each repository has the following protection rules.
 
-### PR 必須 + レビュー必須
+### PR Required + Review Required
 
-- マージには必ず Pull Request が必要（直接 push 不可）
-- Maintainers チームによる 1 名以上の approve が必要
-- approve 後の追加 push で承認は自動取り消し（Dismiss stale approvals）
-- CODEOWNERS によるレビューが必須
+- Merge requires a Pull Request (no direct push)
+- At least 1 approve from the Maintainers team required
+- Approvals are dismissed on new pushes (Dismiss stale approvals)
+- CODEOWNERS review is required
 
-### push 制限
+### Push Restrictions
 
-- `main` / `master` への push は Maintainers チームのみに制限
-- Force push は **禁止**
-- ブランチ削除は **禁止**
-- 管理者であってもバイパス不可（Do not allow bypassing）
+- Push to `main` / `master` is restricted to the Maintainers team only
+- Force push is **prohibited**
+- Branch deletion is **prohibited**
+- Admins cannot bypass (Do not allow bypassing)
 
-### CI 必須
+### CI Required
 
-- マージ前にステータスチェック（lint / test / build）の通過が必要
-- マージ前にブランチが最新であることが必要
+- Status checks (lint / test / build) must pass before merge
+- Branch must be up to date before merge
 
-### その他
+### Other
 
-- 会話（レビューコメント）の解決がマージの前提条件
-- 署名付きコミットを推奨
+- Conversation resolution is required before merge
+- Signed commits are recommended
 
 ### CODEOWNERS
 
-各リポジトリのルートに `.github/CODEOWNERS` を配置し、全変更を Maintainers チームのレビュー対象としています。
+Each repository has `.github/CODEOWNERS` at the root, making all changes subject to Maintainers team review.
 
 ```
 * @nogeass/maintainers
@@ -123,30 +152,30 @@ type の例: `Add`, `Fix`, `Update`, `Remove`, `Refactor`, `Docs`, `Test`
 
 ---
 
-## 権限設計
+## Permission Design
 
-| ロール | 権限 | できること |
-|---|---|---|
-| Maintainers | Write + Admin | コードレビュー、マージ、ブランチ保護設定 |
-| Org メンバー | Read / Triage | Issue 管理、フォーク経由の PR |
-| 外部ユーザー | Read | Issue 起票、フォーク経由の PR |
+| Role | Permission | Capabilities |
+|------|-----------|-------------|
+| Maintainers | Write + Admin | Code review, merge, branch protection settings |
+| Org members | Read / Triage | Issue management, PRs via fork |
+| External users | Read | Issue creation, PRs via fork |
 
-- Org の Base permission は **Read**
-- Write 権限は **Maintainers チームのみ**に付与
-- 外部コラボレータに Write は付与しない
+- Org base permission is **Read**
+- Write permission is granted to **Maintainers team only**
+- External collaborators are not granted Write access
 
 ---
 
-## Self-hosted Runner に関する注意
+## Self-hosted Runner Notice
 
-Public リポジトリで self-hosted runner を使用する場合、フォーク PR から悪意あるコードが実行されるリスクがあります。
+When using self-hosted runners with public repositories, there is a risk of malicious code execution from fork PRs.
 
-- フォーク PR では **GitHub-hosted runner のみ** を使用
-- Self-hosted runner（GPU サーバー等）は **信頼済みブランチ・メンバーのみ** で実行
-- `pull_request_target` の使用は原則禁止
+- Fork PRs use **GitHub-hosted runners only**
+- Self-hosted runners (GPU servers, etc.) are restricted to **trusted branches and members only**
+- Use of `pull_request_target` is prohibited in principle
 
 ---
 
 ## License
 
-All rights reserved. (C) nogeass Inc.
+All rights reserved. (C) no geass inc.
