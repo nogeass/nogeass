@@ -1,4 +1,4 @@
-# nogeass
+# no geass inc.
 
 > **[日本語](readme_ja.md)** | **[한국어](readme_ko.md)** | **[中文](readme_zh.md)**
 

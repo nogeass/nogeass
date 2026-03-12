@@ -1,4 +1,4 @@
-# nogeass
+# ノーギアス株式会社
 
 > **[English](README.md)** | **[한국어](readme_ko.md)** | **[中文](readme_zh.md)**
 
